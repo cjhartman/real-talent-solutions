@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Real Talent Solutions</title>
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 0.5rem;
+            font-weight: 500;
+            color: var(--color-text-main);
+        }
+
+        input,
+        select,
+        textarea {
+            width: 100%;
+            padding: 0.75rem;
+            border: 1px solid var(--color-border);
+            border-radius: 6px;
+            font-family: inherit;
+            font-size: 1rem;
+            background-color: var(--color-bg-subtle);
+            color: var(--color-text-main);
+        }
+
+        input:focus,
+        select:focus,
+        textarea:focus {
+            outline: none;
+            border-color: var(--color-primary);
+            box-shadow: 0 0 0 2px rgba(20, 184, 166, 0.2);
+            /* Teal shadow */
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="container nav-container">
+            <a href="index.html" class="logo">Real Talent Solutions</a>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="industries.html">Industries</a></li>
+                    <li><a href="about.html">About Me</a></li>
+                    <li><a href="contact.html" class="active btn btn-primary"
+                            style="padding: 0.5rem 1rem; font-size: 0.9rem; ">Let's Talk</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="section">
+        <div class="container">
+            <div style="max-width: 600px; margin: 0 auto;">
+                <h1 class="mb-md text-center">Let's Start a Conversation</h1>
+                <p class="text-center mb-xl">Tell me a bit about what you’re building and where you need help.</p>
+
+                <form action="#" method="POST"
+                    style="background: var(--color-bg-body); padding: 2rem; border-radius: 8px; border: 1px solid var(--color-border); box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);">
+
+                    <div class="form-group">
+                        <label for="name">Name</label>
+                        <input type="text" id="name" name="name" required placeholder="Jane Doe">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="company">Company</label>
+                        <input type="text" id="company" name="company" placeholder="Acme Inc.">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" required placeholder="jane@example.com">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Message (Optional)</label>
+                        <textarea id="message" name="message" rows="4"
+                            placeholder="Briefly describe your needs..."></textarea>
+                    </div>
+
+                    <div class="text-center">
+                        <button type="submit" class="btn btn-primary" style="width: 100%;">Send Message</button>
+                    </div>
+
+                </form>
+
+                <div class="text-center mt-xl" style="margin-top: 3rem;">
+                    <p class="mb-sm">Prefer email?</p>
+                    <a href="mailto:hello@realtalentsolutions.com"
+                        style="color: var(--color-accent); font-weight: 500;">hello@realtalentsolutions.com</a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div style="display: flex; justify-content: space-between; flex-wrap: wrap; gap: 2rem;">
+                <div>
+                    <h4 class="logo" style="margin-bottom: 0.5rem;">Real Talent Solutions</h4>
+                    <p style="font-size: 0.9rem;">High-quality talent for teams that need to get hiring right.</p>
+                </div>
+                <div>
+                    <h5
+                        style="font-size: 0.9rem; text-transform: uppercase; color: var(--color-text-muted); margin-bottom: 1rem;">
+                        Navigation</h5>
+                    <ul style="display: flex; flex-direction: column; gap: 0.5rem;">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="industries.html">Industries</a></li>
+                        <li><a href="about.html">About Me</a></li>
+                        <li><a href="how-i-work.html">How I Work</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div
+                style="margin-top: 3rem; padding-top: 1rem; border-top: 1px solid var(--color-border); font-size: 0.85rem; color: var(--color-text-muted);">
+                &copy;
+                <script>document.write(new Date().getFullYear())</script> Real Talent Solutions. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+</body>
+
+</html>
