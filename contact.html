@@ -1,141 +1,129 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Contact | Real Talent Solutions</title>
+    <meta name="description" content="Start a straightforward conversation about your hiring needs with Nigel Flak at Real Talent Solutions.">
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
     <link rel="stylesheet" href="css/style.css">
-    <style>
-        .form-group {
-            margin-bottom: 1.5rem;
-        }
-
-        label {
-            display: block;
-            margin-bottom: 0.5rem;
-            font-weight: 500;
-            color: var(--color-text-main);
-        }
-
-        input,
-        select,
-        textarea {
-            width: 100%;
-            padding: 0.75rem;
-            border: 1px solid var(--color-border);
-            border-radius: 6px;
-            font-family: inherit;
-            font-size: 1rem;
-            background-color: var(--color-bg-subtle);
-            color: var(--color-text-main);
-        }
-
-        input:focus,
-        select:focus,
-        textarea:focus {
-            outline: none;
-            border-color: var(--color-primary);
-            box-shadow: 0 0 0 2px rgba(20, 184, 166, 0.2);
-            /* Teal shadow */
-        }
-    </style>
 </head>
-
 <body>
 
-    <!-- Header -->
-    <header>
-        <div class="container nav-container">
-            <a href="index.html" class="logo">Real Talent Solutions</a>
-            <nav>
-                <ul class="nav-links">
+    <header class="site-header">
+        <div class="container nav-row">
+            <a href="index.html" class="wordmark">
+                <span class="wordmark-stamp">RTS</span>
+                <span>Real Talent Solutions</span>
+            </a>
+            <nav class="site-nav" aria-label="Primary">
+                <ul>
                     <li><a href="services.html">Services</a></li>
-                    <li><a href="industries.html">Industries</a></li>
-                    <li><a href="about.html">About Me</a></li>
-                    <li><a href="contact.html" class="active btn btn-primary"
-                            style="padding: 0.5rem 1rem; font-size: 0.9rem; ">Let's Talk</a></li>
+                    <li><a href="experience.html">Experience</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="lets-be-real.html">Let's Be Real</a></li>
+                    <li><a href="contact.html" class="nav-cta active">Start a Conversation</a></li>
                 </ul>
             </nav>
+            <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-drawer">Menu</button>
+        </div>
+        <div class="mobile-drawer" id="mobile-drawer">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="experience.html">Experience</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="how-i-work.html">How I Work</a></li>
+                <li><a href="lets-be-real.html">Let's Be Real</a></li>
+                <li><a href="contact.html" class="drawer-cta">Start a Conversation</a></li>
+            </ul>
         </div>
     </header>
 
-    <section class="section">
-        <div class="container">
-            <div style="max-width: 600px; margin: 0 auto;">
-                <h1 class="mb-md text-center">Let's Start a Conversation</h1>
-                <p class="text-center mb-xl">Tell me a bit about what you’re building and where you need help.</p>
-
-                <form action="#" method="POST"
-                    style="background: var(--color-bg-body); padding: 2rem; border-radius: 8px; border: 1px solid var(--color-border); box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);">
-
-                    <div class="form-group">
-                        <label for="name">Name</label>
-                        <input type="text" id="name" name="name" required placeholder="Jane Doe">
-                    </div>
-
-                    <div class="form-group">
-                        <label for="company">Company</label>
-                        <input type="text" id="company" name="company" placeholder="Acme Inc.">
-                    </div>
-
-                    <div class="form-group">
-                        <label for="email">Email</label>
-                        <input type="email" id="email" name="email" required placeholder="jane@example.com">
-                    </div>
-
-                    <div class="form-group">
-                        <label for="message">Message (Optional)</label>
-                        <textarea id="message" name="message" rows="4"
-                            placeholder="Briefly describe your needs..."></textarea>
-                    </div>
-
-                    <div class="text-center">
-                        <button type="submit" class="btn btn-primary" style="width: 100%;">Send Message</button>
-                    </div>
-
-                </form>
-
-                <div class="text-center mt-xl" style="margin-top: 3rem;">
-                    <p class="mb-sm">Prefer email?</p>
-                    <a href="mailto:hello@realtalentsolutions.com"
-                        style="color: var(--color-accent); font-weight: 500;">hello@realtalentsolutions.com</a>
-                </div>
-
+    <main>
+        <section class="page-hero">
+            <div class="container">
+                <span class="eyebrow">Contact</span>
+                <h1>Let's start with a <em>real</em> conversation.</h1>
+                <p class="lead">Tell me a bit about what you're building and what role is on your mind — even if you're not sure yet whether RTS is the right fit.</p>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- Footer -->
-    <footer>
-        <div class="container">
-            <div style="display: flex; justify-content: space-between; flex-wrap: wrap; gap: 2rem;">
-                <div>
-                    <h4 class="logo" style="margin-bottom: 0.5rem;">Real Talent Solutions</h4>
-                    <p style="font-size: 0.9rem;">High-quality talent for teams that need to get hiring right.</p>
+        <section class="section">
+            <div class="container">
+                <div class="contact-grid">
+                    <div class="direct-email-card">
+                        <span class="eyebrow eyebrow-red">Direct Email</span>
+                        <p class="direct-email-lead">No contact form that disappears into a black box. Just send me a note directly.</p>
+                        <a href="mailto:hello@realtalentsolution.com?subject=RTS%20Inquiry" class="direct-email-address">hello@realtalentsolution.com</a>
+
+                        <div class="actions-row" style="margin-top: 2rem;">
+                            <button type="button" class="btn btn-primary" id="copy-email-btn" data-email="hello@realtalentsolution.com">Copy Email Address</button>
+                            <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=hello@realtalentsolution.com&amp;su=RTS%20Inquiry" target="_blank" rel="noopener noreferrer" class="btn-text">Open in Gmail &rarr;</a>
+                            <a href="mailto:hello@realtalentsolution.com?subject=RTS%20Inquiry" class="btn-text">Open Mail App &rarr;</a>
+                        </div>
+                        <p id="copy-status" class="form-note" aria-live="polite"></p>
+
+                        <div class="direct-email-tips">
+                            <span class="eyebrow">Helpful to include (optional)</span>
+                            <p>The role you're hiring for, a link to your company, and a rough sense of timing — or just say hi and we'll take it from there.</p>
+                        </div>
+                    </div>
+
+                    <aside class="contact-aside">
+                        <div class="contact-block" style="border-top: none; padding-top: 0;">
+                            <span class="eyebrow">What Happens Next</span>
+                            <ul class="expect-list">
+                                <li><span>01</span>You hear back directly from me — not an automated sequence or sales rep.</li>
+                                <li><span>02</span>We have a straight, low-pressure conversation about the role and context.</li>
+                                <li><span>03</span>If RTS makes sense, I'll share how I'd run the search. If not, I'll tell you honestly.</li>
+                            </ul>
+                        </div>
+
+                        <div class="contact-block">
+                            <p style="font-family: var(--font-serif); font-style: italic; font-size: 1.05rem; color: var(--text-main);">"No pitch deck. Just a real conversation about who you need and how to find them."</p>
+                        </div>
+                    </aside>
                 </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
                 <div>
-                    <h5
-                        style="font-size: 0.9rem; text-transform: uppercase; color: var(--color-text-muted); margin-bottom: 1rem;">
-                        Navigation</h5>
-                    <ul style="display: flex; flex-direction: column; gap: 0.5rem;">
+                    <div class="footer-brand">Real Talent Solutions</div>
+                    <p>Real Talent. Real Solutions. Real Results.</p>
+                    <p style="margin-top: 0.75rem; max-width: 36ch;">Independent, founder-led recruiting and direct-hire search for startups and growing businesses.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Navigate</h4>
+                    <ul>
                         <li><a href="index.html">Home</a></li>
                         <li><a href="services.html">Services</a></li>
-                        <li><a href="industries.html">Industries</a></li>
-                        <li><a href="about.html">About Me</a></li>
+                        <li><a href="experience.html">Experience</a></li>
+                        <li><a href="about.html">About</a></li>
                         <li><a href="how-i-work.html">How I Work</a></li>
+                        <li><a href="lets-be-real.html">Let's Be Real</a></li>
                         <li><a href="contact.html">Contact</a></li>
                     </ul>
                 </div>
+                <div class="footer-col">
+                    <h4>Direct</h4>
+                    <ul>
+                        <li><a href="mailto:hello@realtalentsolution.com">hello@realtalentsolution.com</a></li>
+                        <li><a href="contact.html">Start a Conversation &rarr;</a></li>
+                    </ul>
+                </div>
             </div>
-            <div
-                style="margin-top: 3rem; padding-top: 1rem; border-top: 1px solid var(--color-border); font-size: 0.85rem; color: var(--color-text-muted);">
-                &copy;
-                <script>document.write(new Date().getFullYear())</script> Real Talent Solutions. All rights reserved.
+            <div class="footer-bottom">
+                <span>&copy; <span data-year></span> Real Talent Solutions. All rights reserved.</span>
+                <span>Let's Be Real.</span>
             </div>
         </div>
     </footer>
 
+    <script src="js/main.js"></script>
 </body>
-
 </html>

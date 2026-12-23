@@ -1,136 +1,188 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>How I Work | Real Talent Solutions</title>
+    <meta name="description" content="A straightforward 7-step direct-hire search process with direct founder access, honest assessment, and real accountability.">
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
     <link rel="stylesheet" href="css/style.css">
 </head>
-
 <body>
 
-    <!-- Header -->
-    <header>
-        <div class="container nav-container">
-            <a href="index.html" class="logo">Real Talent Solutions</a>
-            <nav>
-                <ul class="nav-links">
+    <header class="site-header">
+        <div class="container nav-row">
+            <a href="index.html" class="wordmark">
+                <span class="wordmark-stamp">RTS</span>
+                <span>Real Talent Solutions</span>
+            </a>
+            <nav class="site-nav" aria-label="Primary">
+                <ul>
                     <li><a href="services.html">Services</a></li>
-                    <li><a href="industries.html">Industries</a></li>
-                    <li><a href="about.html">About Me</a></li>
-                    <li><a href="contact.html" class="btn btn-primary"
-                            style="padding: 0.5rem 1rem; font-size: 0.9rem; ">Let's Talk</a></li>
+                    <li><a href="experience.html">Experience</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="lets-be-real.html">Let's Be Real</a></li>
+                    <li><a href="contact.html" class="nav-cta">Start a Conversation</a></li>
                 </ul>
             </nav>
+            <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-drawer">Menu</button>
+        </div>
+        <div class="mobile-drawer" id="mobile-drawer">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="experience.html">Experience</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="how-i-work.html" class="active">How I Work</a></li>
+                <li><a href="lets-be-real.html">Let's Be Real</a></li>
+                <li><a href="contact.html" class="drawer-cta">Start a Conversation</a></li>
+            </ul>
         </div>
     </header>
 
-    <section class="section">
-        <div class="container">
-            <h1 class="mb-xl text-center">How I Work</h1>
-
-            <div style="max-width: 800px; margin: 0 auto;">
-
-                <!-- Step 1 -->
-                <div class="mb-lg" style="display: flex; gap: 1.5rem;">
-                    <div
-                        style="flex-shrink: 0; width: 40px; height: 40px; background: var(--color-primary);  border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: 700;">
-                        1</div>
-                    <div>
-                        <h3>Intake & Alignment</h3>
-                        <p>We start by diving deep into your business goals, culture, and the specific needs for the
-                            role. I don't just take a job description; I help refine it.</p>
-                    </div>
-                </div>
-
-                <!-- Step 2 -->
-                <div class="mb-lg" style="display: flex; gap: 1.5rem;">
-                    <div
-                        style="flex-shrink: 0; width: 40px; height: 40px; background: var(--color-primary);  border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: 700;">
-                        2</div>
-                    <div>
-                        <h3>Role Definition & Success Metrics</h3>
-                        <p>We define exactly what "good" looks like. We establish scorecards and clear success metrics
-                            to remove bias and ensure alignment.</p>
-                    </div>
-                </div>
-
-                <!-- Step 3 -->
-                <div class="mb-lg" style="display: flex; gap: 1.5rem;">
-                    <div
-                        style="flex-shrink: 0; width: 40px; height: 40px; background: var(--color-primary);  border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: 700;">
-                        3</div>
-                    <div>
-                        <h3>Sourcing & Outreach</h3>
-                        <p>I use a targeted, research-driven approach to identify and engage top passive talent. My
-                            outreach is personalized and high-touch.</p>
-                    </div>
-                </div>
-
-                <!-- Step 4 -->
-                <div class="mb-lg" style="display: flex; gap: 1.5rem;">
-                    <div
-                        style="flex-shrink: 0; width: 40px; height: 40px; background: var(--color-primary);  border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: 700;">
-                        4</div>
-                    <div>
-                        <h3>Interview Partnership</h3>
-                        <p>I guide the interview process, ensuring a great candidate experience. I can also sit on
-                            interview panels or coach your team on how to interview effectively.</p>
-                    </div>
-                </div>
-
-                <!-- Step 5 -->
-                <div class="mb-lg" style="display: flex; gap: 1.5rem;">
-                    <div
-                        style="flex-shrink: 0; width: 40px; height: 40px; background: var(--color-primary);  border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: 700;">
-                        5</div>
-                    <div>
-                        <h3>Offer & Close Support</h3>
-                        <p>I support the negotiation and closing process, ensuring a smooth transition from candidate to
-                            new hire.</p>
-                    </div>
-                </div>
-
-                <div class="text-center" style="margin-top: 3rem;">
-                    <p class="mb-md">Ready to build your team?</p>
-                    <a href="contact.html" class="btn btn-primary">Start the Process</a>
-                </div>
-
+    <main>
+        <section class="page-hero">
+            <div class="container">
+                <span class="eyebrow">How I Work</span>
+                <h1>A straightforward search process. <em>No</em> black box.</h1>
+                <p class="lead">Good recruiting isn't mysterious. It takes clarity up front, thoughtful outreach, honest evaluation, and someone willing to own the details from start to finish.</p>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- Footer -->
-    <footer>
-        <div class="container">
-            <div style="display: flex; justify-content: space-between; flex-wrap: wrap; gap: 2rem;">
-                <div>
-                    <h4 class="logo" style="margin-bottom: 0.5rem;">Real Talent Solutions</h4>
-                    <p style="font-size: 0.9rem;">High-quality talent for teams that need to get hiring right.</p>
+        <section class="section">
+            <div class="container">
+                <div class="section-head">
+                    <div>
+                        <span class="eyebrow">The Process · 01–07</span>
+                        <h2>How every search runs.</h2>
+                    </div>
                 </div>
+
                 <div>
-                    <h5
-                        style="font-size: 0.9rem; text-transform: uppercase; color: var(--color-text-muted); margin-bottom: 1rem;">
-                        Navigation</h5>
-                    <ul style="display: flex; flex-direction: column; gap: 0.5rem;">
+                    <div class="index-row">
+                        <span class="index-num">01</span>
+                        <span class="index-title">Understand the business &amp; need</span>
+                        <span class="index-desc">Before sending a single message, we get clear on what's actually happening inside the company, why this role matters right now, and what success looks like in the seat.</span>
+                        <span class="index-arrow"></span>
+                    </div>
+                    <div class="index-row">
+                        <span class="index-num">02</span>
+                        <span class="index-title">Develop a custom search strategy</span>
+                        <span class="index-desc">No recycled keyword searches. We map out the right backgrounds, target companies, market realities, and trade-offs so we're looking in the right places from day one.</span>
+                        <span class="index-arrow"></span>
+                    </div>
+                    <div class="index-row">
+                        <span class="index-num">03</span>
+                        <span class="index-title">Identify &amp; engage relevant talent</span>
+                        <span class="index-desc">Direct, thoughtful outreach to people who actually make sense for the role — representing your business honestly rather than overselling it.</span>
+                        <span class="index-arrow"></span>
+                    </div>
+                    <div class="index-row">
+                        <span class="index-num">04</span>
+                        <span class="index-title">Honest assessment &amp; representation</span>
+                        <span class="index-desc">You get real signal, not coached answers or inflated profiles. If someone has strengths and gaps, I'll tell you both. If someone isn't right, I'll say that too.</span>
+                        <span class="index-arrow"></span>
+                    </div>
+                    <div class="index-row">
+                        <span class="index-num">05</span>
+                        <span class="index-title">Manage communication &amp; interviews</span>
+                        <span class="index-desc">Keeping momentum tight, feedback clear, and both sides informed so strong candidates don't fall through the cracks of a slow or sloppy process.</span>
+                        <span class="index-arrow"></span>
+                    </div>
+                    <div class="index-row">
+                        <span class="index-num">06</span>
+                        <span class="index-title">Support offer &amp; close</span>
+                        <span class="index-desc">Navigating compensation, expectations, and final decisions cleanly so there are no late surprises once an offer goes out.</span>
+                        <span class="index-arrow"></span>
+                    </div>
+                    <div class="index-row">
+                        <span class="index-num">07</span>
+                        <span class="index-title">Accountability for search quality</span>
+                        <span class="index-desc">Success isn't just someone signing an offer letter. The goal is a hire who actually fits, contributes, and makes sense six months and two years down the line.</span>
+                        <span class="index-arrow"></span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="band-ink">
+            <div class="container">
+                <span class="eyebrow eyebrow-red">Why It's Different</span>
+                <p class="philosophy-quote">Same objective. Very different experience.</p>
+
+                <div class="compare-grid">
+                    <div class="compare-col">
+                        <h3>Typical Agency Model</h3>
+                        <ul>
+                            <li>Pitched by sales, handed to an account manager, sourced by junior recruiters</li>
+                            <li>Measured on volume of resumes submitted and speed to invoice</li>
+                            <li>Pressure to push candidates forward to close the deal</li>
+                            <li>Cookie-cutter process across every role and company</li>
+                            <li>Unnecessary agency overhead baked into the fee</li>
+                        </ul>
+                    </div>
+                    <div class="compare-col rts">
+                        <h3>Working With RTS</h3>
+                        <ul>
+                            <li>One experienced recruiting partner from kickoff through offer</li>
+                            <li>Measured on quality of fit and long-term outcomes</li>
+                            <li>Willing to tell you honestly when someone isn't the right hire</li>
+                            <li>Search strategy tailored to your business and stage</li>
+                            <li>Lean model focused on real value, not bloat</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="cta-band" style="border-top: 1px solid var(--rule-ink);">
+            <div class="container">
+                <span class="eyebrow" style="color: var(--text-on-ink-muted);">Start a Conversation</span>
+                <h2>Ready to talk through a search?</h2>
+                <p>Share the role and a bit of context on your team. We'll keep the first call direct and useful.</p>
+                <div class="actions-row">
+                    <a href="contact.html" class="btn btn-primary">Start a Conversation</a>
+                    <a href="mailto:hello@realtalentsolution.com" class="btn-text">hello@realtalentsolution.com</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <div class="footer-brand">Real Talent Solutions</div>
+                    <p>Real Talent. Real Solutions. Real Results.</p>
+                    <p style="margin-top: 0.75rem; max-width: 36ch;">Independent, founder-led recruiting and direct-hire search for startups and growing businesses.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Navigate</h4>
+                    <ul>
                         <li><a href="index.html">Home</a></li>
                         <li><a href="services.html">Services</a></li>
-                        <li><a href="industries.html">Industries</a></li>
-                        <li><a href="about.html">About Me</a></li>
+                        <li><a href="experience.html">Experience</a></li>
+                        <li><a href="about.html">About</a></li>
                         <li><a href="how-i-work.html">How I Work</a></li>
+                        <li><a href="lets-be-real.html">Let's Be Real</a></li>
                         <li><a href="contact.html">Contact</a></li>
                     </ul>
                 </div>
+                <div class="footer-col">
+                    <h4>Direct</h4>
+                    <ul>
+                        <li><a href="mailto:hello@realtalentsolution.com">hello@realtalentsolution.com</a></li>
+                        <li><a href="contact.html">Start a Conversation &rarr;</a></li>
+                    </ul>
+                </div>
             </div>
-            <div
-                style="margin-top: 3rem; padding-top: 1rem; border-top: 1px solid var(--color-border); font-size: 0.85rem; color: var(--color-text-muted);">
-                &copy;
-                <script>document.write(new Date().getFullYear())</script> Real Talent Solutions. All rights reserved.
+            <div class="footer-bottom">
+                <span>&copy; <span data-year></span> Real Talent Solutions. All rights reserved.</span>
+                <span>Let's Be Real.</span>
             </div>
         </div>
     </footer>
 
+    <script src="js/main.js"></script>
 </body>
-
 </html>

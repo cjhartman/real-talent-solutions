@@ -1,136 +1,198 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Services | Real Talent Solutions</title>
+    <title>Recruiting Services | Real Talent Solutions</title>
+    <meta name="description" content="Direct-hire recruiting and search services — full-cycle recruiting, professional roles, leadership and executive search, and specialized technical search.">
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
     <link rel="stylesheet" href="css/style.css">
 </head>
-
 <body>
 
-    <!-- Header -->
-    <header>
-        <div class="container nav-container">
-            <a href="index.html" class="logo">Real Talent Solutions</a>
-            <nav>
-                <ul class="nav-links">
+    <header class="site-header">
+        <div class="container nav-row">
+            <a href="index.html" class="wordmark">
+                <span class="wordmark-stamp">RTS</span>
+                <span>Real Talent Solutions</span>
+            </a>
+            <nav class="site-nav" aria-label="Primary">
+                <ul>
                     <li><a href="services.html" class="active">Services</a></li>
-                    <li><a href="industries.html">Industries</a></li>
-                    <li><a href="about.html">About Me</a></li>
-                    <li><a href="contact.html" class="btn btn-primary"
-                            style="padding: 0.5rem 1rem; font-size: 0.9rem; ">Let's Talk</a></li>
+                    <li><a href="experience.html">Experience</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="lets-be-real.html">Let's Be Real</a></li>
+                    <li><a href="contact.html" class="nav-cta">Start a Conversation</a></li>
                 </ul>
             </nav>
+            <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-drawer">Menu</button>
+        </div>
+        <div class="mobile-drawer" id="mobile-drawer">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="services.html" class="active">Services</a></li>
+                <li><a href="experience.html">Experience</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="how-i-work.html">How I Work</a></li>
+                <li><a href="lets-be-real.html">Let's Be Real</a></li>
+                <li><a href="contact.html" class="drawer-cta">Start a Conversation</a></li>
+            </ul>
         </div>
     </header>
 
-    <!-- Hero -->
-    <section class="section" style="padding-bottom: 0;">
-        <div class="container">
-            <h1 class="mb-md">How I Can Help</h1>
-            <p class="mb-lg" style="font-size: 1.25rem; max-width: 700px;">Flexible engagement models designed for
-                startups and growth teams. Whether you need an embedded partner or focused search support.</p>
-        </div>
-    </section>
-
-    <!-- Core Services -->
-    <section class="section">
-        <div class="container">
-            <h2 class="mb-lg">Core Services</h2>
-            <div class="grid"
-                style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 3rem;">
-
-                <!-- Service 1 -->
-                <div>
-                    <h3>Fractional Recruiting Support</h3>
-                    <p>Embedded recruiting support for growing teams. Ideal for companies without in-house TA or those
-                        needing extra capacity during a sprint.</p>
-                </div>
-
-                <!-- Service 2 -->
-                <div>
-                    <h3>Full-Cycle Recruiting</h3>
-                    <p>End-to-end management: Intake → sourcing → interviews → offers → close. Focused on high-impact,
-                        hard-to-hire roles.</p>
-                </div>
-
-                <!-- Service 3 -->
-                <div>
-                    <h3>G&A & GTM Specialization</h3>
-                    <p>Deep expertise in Finance, Legal, People, Ops, as well as Sales, Marketing, RevOps, and Customer
-                        Success roles.</p>
-                </div>
-
-                <!-- Service 4 -->
-                <div>
-                    <h3>Process & Advisory Support</h3>
-                    <p>Role scoping, leveling, interview process design, hiring manager coaching, and early TA
-                        infrastructure setup.</p>
-                </div>
-
+    <main>
+        <section class="page-hero">
+            <div class="container">
+                <span class="eyebrow">Recruiting Services</span>
+                <h1>Direct-hire search built around the role — <em>not</em> a rigid template.</h1>
+                <p class="lead">The primary work I do is simple to explain: help companies identify, attract, evaluate, and hire the right people. Every engagement is run directly by me from strategy through offer.</p>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- Engagement Models -->
-    <section class="section" style="background-color: var(--color-bg-subtle);">
-        <div class="container">
-            <h2 class="mb-lg">Engagement Models</h2>
-            <div style="display: flex; gap: 2rem; flex-wrap: wrap;">
-                <div
-                    style="flex: 1; min-width: 250px; background: var(--color-bg-body); padding: 2rem; border-radius: 8px; border: 1px solid var(--color-border);">
-                    <h3>Fractional / Part-time</h3>
-                    <p>Ongoing support for a set number of hours or days per week.</p>
+        <section class="section">
+            <div class="container">
+                <div class="service-detail" id="full-cycle">
+                    <div class="index-num">01</div>
+                    <div>
+                        <h2>Full-Cycle Recruiting</h2>
+                    </div>
+                    <div>
+                        <p class="index-desc">End-to-end ownership of a search — from digging into the role and shaping the search strategy through candidate identification, honest evaluation, interview coordination, offer negotiation, and close.</p>
+                        <div class="service-meta-grid">
+                            <div>
+                                <h3>Best When</h3>
+                                <p>You have an important role to fill and want one experienced partner owning the entire process without dropping the ball.</p>
+                            </div>
+                            <div>
+                                <h3>What You Get</h3>
+                                <p>Direct communication, calibrated candidates, candid feedback on both sides, and clear visibility from day one.</p>
+                            </div>
+                        </div>
+                    </div>
                 </div>
-                <div
-                    style="flex: 1; min-width: 250px; background: var(--color-bg-body); padding: 2rem; border-radius: 8px; border: 1px solid var(--color-border);">
-                    <h3>Project-Based</h3>
-                    <p>Focused execution on a specific set of roles or a hiring sprint.</p>
+
+                <div class="service-detail" id="professional">
+                    <div class="index-num">02</div>
+                    <div>
+                        <h2>Professional Recruiting</h2>
+                    </div>
+                    <div>
+                        <p class="index-desc">Identifying and hiring individual contributors and core professional talent across business functions — the people who keep operations running, revenue growing, and teams executing.</p>
+                        <div class="service-meta-grid">
+                            <div>
+                                <h3>Best When</h3>
+                                <p>You're building out your team, replacing a key seat, or hiring roles where culture, adaptability, and real output matter more than buzzwords.</p>
+                            </div>
+                            <div>
+                                <h3>What You Get</h3>
+                                <p>A focused shortlist of people who actually fit the stage your business is in — not a stack of unfiltered resumes.</p>
+                            </div>
+                        </div>
+                    </div>
                 </div>
-                <div
-                    style="flex: 1; min-width: 250px; background: var(--color-bg-body); padding: 2rem; border-radius: 8px; border: 1px solid var(--color-border);">
-                    <h3>Interim Coverage</h3>
-                    <p>Seamless coverage for parental leave, gaps between leaders, or transitions.</p>
+
+                <div class="service-detail" id="leadership">
+                    <div class="index-num">03</div>
+                    <div>
+                        <h2>Leadership &amp; Executive Search</h2>
+                    </div>
+                    <div>
+                        <p class="index-desc">Identifying and engaging experienced managers, directors, vice presidents, and executive leaders who can take ownership of a function, build teams, and grow with the company.</p>
+                        <div class="service-meta-grid">
+                            <div>
+                                <h3>Best When</h3>
+                                <p>You're hiring a first leader in a function, upgrading leadership as you scale, or running a sensitive search that needs discretion and judgment.</p>
+                            </div>
+                            <div>
+                                <h3>What You Get</h3>
+                                <p>Thoughtful outreach, thorough assessment beyond the resume, and honest counsel on trade-offs before you extend an offer.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="service-detail" id="specialized">
+                    <div class="index-num">04</div>
+                    <div>
+                        <h2>Specialized &amp; Technical Search</h2>
+                    </div>
+                    <div>
+                        <p class="index-desc">Customized search strategies for technical, niche, and difficult-to-fill positions that require direct outreach and real market understanding — not posting a job and waiting.</p>
+                        <div class="service-meta-grid">
+                            <div>
+                                <h3>Best When</h3>
+                                <p>A role has been open too long, the talent pool is narrow, or you're looking for an unusual mix of skills and startup adaptability.</p>
+                            </div>
+                            <div>
+                                <h3>What You Get</h3>
+                                <p>A tailored sourcing strategy built around your specific market, honest feedback on role expectations, and steady traction.</p>
+                            </div>
+                        </div>
+                    </div>
                 </div>
             </div>
-            <div class="text-center" style="margin-top: 3rem;">
-                <a href="contact.html" class="btn btn-primary">Discuss Your Needs</a>
-            </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- Footer -->
-    <footer>
-        <div class="container">
-            <div style="display: flex; justify-content: space-between; flex-wrap: wrap; gap: 2rem;">
-                <div>
-                    <h4 class="logo" style="margin-bottom: 0.5rem;">Real Talent Solutions</h4>
-                    <p style="font-size: 0.9rem;">High-quality talent for teams that need to get hiring right.</p>
+        <section class="band-ink">
+            <div class="container">
+                <span class="eyebrow eyebrow-red">No Cookie-Cutter Packages</span>
+                <p class="philosophy-quote">These categories describe the work I do — not rigid boxes around what I can take on.</p>
+                <p class="muted">Whether you're hiring a first sales leader, a software engineer, an accountant, an operations manager, or a VP of People, the approach is shaped around your business, your timeline, and what success actually looks like in the seat.</p>
+                <div class="actions-row">
+                    <a href="experience.html" class="btn-text" style="color: var(--text-on-ink); border-bottom-color: var(--text-on-ink-muted);">See Areas of Experience &rarr;</a>
+                    <a href="how-i-work.html" class="btn-text" style="color: var(--text-on-ink); border-bottom-color: var(--text-on-ink-muted);">See How I Work &rarr;</a>
                 </div>
+            </div>
+        </section>
+
+        <section class="cta-band" style="border-top: 1px solid var(--rule-ink);">
+            <div class="container">
+                <span class="eyebrow" style="color: var(--text-on-ink-muted);">Start a Conversation</span>
+                <h2>Have a role you're trying to fill?</h2>
+                <p>Reach out and tell me what you're looking for. If RTS is the right fit, I'll tell you how I'd approach it. If not, I'll be straight about that too.</p>
+                <div class="actions-row">
+                    <a href="contact.html" class="btn btn-primary">Start a Conversation</a>
+                    <a href="mailto:hello@realtalentsolution.com" class="btn-text">hello@realtalentsolution.com</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
                 <div>
-                    <h5
-                        style="font-size: 0.9rem; text-transform: uppercase; color: var(--color-text-muted); margin-bottom: 1rem;">
-                        Navigation</h5>
-                    <ul style="display: flex; flex-direction: column; gap: 0.5rem;">
+                    <div class="footer-brand">Real Talent Solutions</div>
+                    <p>Real Talent. Real Solutions. Real Results.</p>
+                    <p style="margin-top: 0.75rem; max-width: 36ch;">Independent, founder-led recruiting and direct-hire search for startups and growing businesses.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Navigate</h4>
+                    <ul>
                         <li><a href="index.html">Home</a></li>
                         <li><a href="services.html">Services</a></li>
-                        <li><a href="industries.html">Industries</a></li>
-                        <li><a href="about.html">About Me</a></li>
+                        <li><a href="experience.html">Experience</a></li>
+                        <li><a href="about.html">About</a></li>
                         <li><a href="how-i-work.html">How I Work</a></li>
+                        <li><a href="lets-be-real.html">Let's Be Real</a></li>
                         <li><a href="contact.html">Contact</a></li>
                     </ul>
                 </div>
+                <div class="footer-col">
+                    <h4>Direct</h4>
+                    <ul>
+                        <li><a href="mailto:hello@realtalentsolution.com">hello@realtalentsolution.com</a></li>
+                        <li><a href="contact.html">Start a Conversation &rarr;</a></li>
+                    </ul>
+                </div>
             </div>
-            <div
-                style="margin-top: 3rem; padding-top: 1rem; border-top: 1px solid var(--color-border); font-size: 0.85rem; color: var(--color-text-muted);">
-                &copy;
-                <script>document.write(new Date().getFullYear())</script> Real Talent Solutions. All rights reserved.
+            <div class="footer-bottom">
+                <span>&copy; <span data-year></span> Real Talent Solutions. All rights reserved.</span>
+                <span>Let's Be Real.</span>
             </div>
         </div>
     </footer>
 
+    <script src="js/main.js"></script>
 </body>
-
 </html>

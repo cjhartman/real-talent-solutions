@@ -3,96 +3,240 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Real Talent Solutions | Strategic Recruiting</title>
+    <title>Real Talent Solutions | Independent Recruiting &amp; Direct-Hire Search</title>
+    <meta name="description" content="Independent, founder-led recruiting and direct-hire search for startups and growing businesses. Real Talent. Real Solutions. Real Results.">
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 
-    <!-- Header -->
-    <header>
-        <div class="container nav-container">
-            <a href="index.html" class="logo">Real Talent Solutions</a>
-            <nav>
-                <ul class="nav-links">
+    <header class="site-header">
+        <div class="container nav-row">
+            <a href="index.html" class="wordmark">
+                <span class="wordmark-stamp">RTS</span>
+                <span>Real Talent Solutions</span>
+            </a>
+            <nav class="site-nav" aria-label="Primary">
+                <ul>
                     <li><a href="services.html">Services</a></li>
-                    <li><a href="industries.html">Industries</a></li>
-                    <li><a href="about.html">About Me</a></li>
-                    <li><a href="contact.html" class="btn btn-primary" style="padding: 0.5rem 1rem; font-size: 0.9rem; ">Let's Talk</a></li>
+                    <li><a href="experience.html">Experience</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="lets-be-real.html">Let's Be Real</a></li>
+                    <li><a href="contact.html" class="nav-cta">Start a Conversation</a></li>
                 </ul>
             </nav>
+            <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-drawer">Menu</button>
+        </div>
+        <div class="mobile-drawer" id="mobile-drawer">
+            <ul>
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="experience.html">Experience</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="how-i-work.html">How I Work</a></li>
+                <li><a href="lets-be-real.html">Let's Be Real</a></li>
+                <li><a href="contact.html" class="drawer-cta">Start a Conversation</a></li>
+            </ul>
         </div>
     </header>
 
-    <!-- Hero Section -->
-    <section class="section">
-        <div class="container text-center" style="max-width: 800px;">
-            <h1 class="mb-md">Strategic Recruiting for High-Growth Teams</h1>
-            <p class="mb-lg" style="font-size: 1.25rem;">Fractional recruiting support for startups and growing companies across G&A and GTM roles.</p>
-            <a href="contact.html" class="btn btn-primary">Start a Conversation</a>
-        </div>
-    </section>
-
-    <!-- Key Points Section -->
-    <section class="section" style="background-color: var(--color-bg-subtle);">
-        <div class="container">
-            <div class="grid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem;">
-                <!-- Column 1 -->
-                <div>
-                    <h3>What I Do</h3>
-                    <ul style="list-style: disc; padding-left: 1.25rem; color: var(--color-text-muted);">
-                        <li class="mb-sm">Full-cycle recruiting for critical roles</li>
-                        <li class="mb-sm">Startup-ready, operator-level partnership</li>
-                        <li class="mb-sm">Flexible, fractional engagement models</li>
-                        <li class="mb-sm">Focus on quality of hire over speed alone</li>
-                    </ul>
+    <main>
+        <!-- Hero -->
+        <section class="hero">
+            <div class="container">
+                <span class="eyebrow">01 / Independent Recruiting &amp; Direct-Hire Search</span>
+                <h1 class="display-title">Recruiting for growing companies where every hire <em>actually</em> matters.</h1>
+                <p class="lead">Founder-led direct-hire search for startups and growing businesses — from critical individual contributors to senior leadership. Direct access, honest advice, zero agency overhead.</p>
+                <div class="actions-row">
+                    <a href="contact.html" class="btn btn-primary">Start a Conversation</a>
+                    <a href="lets-be-real.html" class="btn-text">Read "Let's Be Real" &rarr;</a>
                 </div>
-                <!-- Column 2 -->
-                <div>
-                    <h3>Who I Work With</h3>
-                    <ul style="list-style: disc; padding-left: 1.25rem; color: var(--color-text-muted);">
-                        <li class="mb-sm">Early-stage to growth-stage startups</li>
-                        <li class="mb-sm">Founder-led teams</li>
-                        <li class="mb-sm">Companies hiring their first or next layer of leaders</li>
-                    </ul>
-                </div>
-                <!-- Column 3 -->
-                <div>
-                    <h3>My Differentiator</h3>
-                    <ul style="list-style: disc; padding-left: 1.25rem; color: var(--color-text-muted);">
-                        <li class="mb-sm">Solo operator = direct accountability</li>
-                        <li class="mb-sm">TA + HR hybrid perspective</li>
-                        <li class="mb-sm">Built for ambiguity and fast-moving teams</li>
-                    </ul>
+                <div class="hero-meta">
+                    <span>Direct Founder Access</span>
+                    <span>Startup &amp; Growth-Stage Focus</span>
+                    <span>IC to Executive Search</span>
+                    <span>No Account Managers</span>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- Footer -->
-    <footer>
-        <div class="container">
-            <div style="display: flex; justify-content: space-between; flex-wrap: wrap; gap: 2rem;">
-                <div>
-                    <h4 class="logo" style="margin-bottom: 0.5rem;">Real Talent Solutions</h4>
-                    <p style="font-size: 0.9rem;">High-quality talent for teams that need to get hiring right.</p>
+        <!-- Philosophy Band -->
+        <section class="band-ink">
+            <div class="container">
+                <span class="eyebrow eyebrow-red">Let's Be Real.</span>
+                <p class="philosophy-quote">"Recruiting has become an industry focused on placements, fees, and filling seats. A placement is easy to celebrate. <em>A great hire is what actually matters.</em>"</p>
+                <p class="muted">Candidates become inventory. Clients become accounts. RTS exists because there's a more honest way to run a search — understand the business, represent people truthfully, and stay accountable for the outcome.</p>
+                <div class="principles-row">
+                    <div>01 / Fit over fills</div>
+                    <div>02 / People aren't products</div>
+                    <div>03 / Objective advice — even when it's "don't hire"</div>
                 </div>
+            </div>
+        </section>
+
+        <!-- Recruiting Services -->
+        <section class="section">
+            <div class="container">
+                <div class="section-head">
+                    <div>
+                        <span class="eyebrow">02 / Recruiting Services</span>
+                        <h2>Built for the roles that move your business.</h2>
+                    </div>
+                    <a href="services.html" class="btn-text">View All Services &rarr;</a>
+                </div>
+
                 <div>
-                    <h5 style="font-size: 0.9rem; text-transform: uppercase; color: var(--color-text-muted); margin-bottom: 1rem;">Navigation</h5>
-                    <ul style="display: flex; flex-direction: column; gap: 0.5rem;">
+                    <a href="services.html#full-cycle" class="index-row">
+                        <span class="index-num">01</span>
+                        <span class="index-title">Full-Cycle Recruiting</span>
+                        <span class="index-desc">End-to-end ownership of a search — from defining what success looks like through sourcing, assessment, interview coordination, offer, and close.</span>
+                        <span class="index-arrow">&rarr;</span>
+                    </a>
+                    <a href="services.html#professional" class="index-row">
+                        <span class="index-num">02</span>
+                        <span class="index-title">Professional Recruiting</span>
+                        <span class="index-desc">Individual contributors and core professional roles across business functions for teams building their foundation or next stage of growth.</span>
+                        <span class="index-arrow">&rarr;</span>
+                    </a>
+                    <a href="services.html#leadership" class="index-row">
+                        <span class="index-num">03</span>
+                        <span class="index-title">Leadership &amp; Executive Search</span>
+                        <span class="index-desc">Experienced managers, directors, VPs, and executive leaders who can build teams and take real ownership from day one.</span>
+                        <span class="index-arrow">&rarr;</span>
+                    </a>
+                    <a href="services.html#specialized" class="index-row">
+                        <span class="index-num">04</span>
+                        <span class="index-title">Specialized &amp; Technical Search</span>
+                        <span class="index-desc">Customized search strategies for technical, niche, and hard-to-fill roles that take more than posting a job and hoping the right person applies.</span>
+                        <span class="index-arrow">&rarr;</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Areas of Experience -->
+        <section class="section section-alt">
+            <div class="container">
+                <div class="section-head">
+                    <div>
+                        <span class="eyebrow">03 / Areas of Experience</span>
+                        <h2>Broad experience. Tailored search.</h2>
+                    </div>
+                    <a href="experience.html" class="btn-text">Explore Experience &rarr;</a>
+                </div>
+
+                <div class="exp-grid">
+                    <div class="exp-item">Startup &amp; Growth-Stage Recruiting</div>
+                    <div class="exp-item">Sales, BD &amp; Go-to-Market</div>
+                    <div class="exp-item">Business &amp; General Operations</div>
+                    <div class="exp-item">HR &amp; People Operations</div>
+                    <div class="exp-item">Finance &amp; Accounting</div>
+                    <div class="exp-item">Marketing &amp; Customer Success</div>
+                    <div class="exp-item">Admin &amp; Corporate Functions</div>
+                    <div class="exp-item">Management &amp; Executive Leadership</div>
+                    <div class="exp-item">Technology &amp; Software Engineering</div>
+                    <div class="exp-item">IT &amp; Technical Operations</div>
+                </div>
+
+                <p class="exp-note">These reflect experience and capabilities — not limits on what RTS can support. Every search is evaluated individually.</p>
+            </div>
+        </section>
+
+        <!-- Founder Intro -->
+        <section class="section">
+            <div class="container">
+                <div class="editorial-split">
+                    <div class="portrait-slot">
+                        <span class="slot-label">Photo Slot · Nigel Flak</span>
+                        <p>Candid natural-light founder portrait goes here (4:5 aspect ratio). Drop an image into assets/ and update this block.</p>
+                    </div>
+                    <div class="founder-copy">
+                        <span class="eyebrow">04 / About the Founder</span>
+                        <h2>You work directly with the person running your search.</h2>
+                        <p class="lead-dark">I'm Nigel Flak. I built Real Talent Solutions so growing businesses can get experienced recruiting without getting passed around an agency.</p>
+                        <p>I've spent more than a decade across third-party agency recruiting, in-house talent acquisition, and recruiting leadership — primarily helping startups and growing companies make hires where the margin for error is small.</p>
+                        <p>You won't get pitched by a salesperson and handed off to a junior recruiter. You work directly with me from kickoff to close.</p>
+                        <div class="actions-row" style="margin-top: 1.5rem;">
+                            <a href="about.html" class="btn-text">More About Me &rarr;</a>
+                            <a href="how-i-work.html" class="btn-text">How I Work &rarr;</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Let's Be Real Preview -->
+        <section class="section rule-top">
+            <div class="container">
+                <div class="section-head">
+                    <div>
+                        <span class="eyebrow eyebrow-red">05 / Let's Be Real — Editorial Series</span>
+                        <h2>Unfiltered takes on hiring.</h2>
+                    </div>
+                    <a href="lets-be-real.html" class="btn-text">Read the Series &rarr;</a>
+                </div>
+
+                <div class="lbr-grid" style="grid-template-columns: 1fr;">
+                    <a href="lets-be-real.html#featured" class="lbr-card" style="min-height: auto; max-width: 720px;">
+                        <div>
+                            <div class="lbr-meta"><span>Featured · Issue 01</span><span>Read &rarr;</span></div>
+                            <h3 style="font-size: clamp(1.65rem, 2.8vw, 2.2rem);">Recruiting has a sales problem.</h3>
+                        </div>
+                        <p style="font-size: 1rem;">Why the pressure to close deals quietly breaks the quality of almost every search.</p>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Final CTA -->
+        <section class="cta-band">
+            <div class="container">
+                <span class="eyebrow" style="color: var(--text-on-ink-muted);">06 / Start a Conversation</span>
+                <h2>Got a hire you need to get right?</h2>
+                <p>Tell me what you're building and the role on your mind — even if you're not sure whether RTS is the right fit yet.</p>
+                <div class="actions-row">
+                    <a href="contact.html" class="btn btn-primary">Start a Conversation</a>
+                    <a href="mailto:hello@realtalentsolution.com" class="btn-text">hello@realtalentsolution.com</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <div class="footer-brand">Real Talent Solutions</div>
+                    <p>Real Talent. Real Solutions. Real Results.</p>
+                    <p style="margin-top: 0.75rem; max-width: 36ch;">Independent, founder-led recruiting and direct-hire search for startups and growing businesses.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Navigate</h4>
+                    <ul>
                         <li><a href="index.html">Home</a></li>
                         <li><a href="services.html">Services</a></li>
-                        <li><a href="industries.html">Industries</a></li>
-                        <li><a href="about.html">About Me</a></li>
+                        <li><a href="experience.html">Experience</a></li>
+                        <li><a href="about.html">About</a></li>
                         <li><a href="how-i-work.html">How I Work</a></li>
+                        <li><a href="lets-be-real.html">Let's Be Real</a></li>
                         <li><a href="contact.html">Contact</a></li>
                     </ul>
                 </div>
+                <div class="footer-col">
+                    <h4>Direct</h4>
+                    <ul>
+                        <li><a href="mailto:hello@realtalentsolution.com">hello@realtalentsolution.com</a></li>
+                        <li><a href="contact.html">Start a Conversation &rarr;</a></li>
+                    </ul>
+                </div>
             </div>
-            <div style="margin-top: 3rem; padding-top: 1rem; border-top: 1px solid var(--color-border); font-size: 0.85rem; color: var(--color-text-muted);">
-                &copy; <script>document.write(new Date().getFullYear())</script> Real Talent Solutions. All rights reserved.
+            <div class="footer-bottom">
+                <span>&copy; <span data-year></span> Real Talent Solutions. All rights reserved.</span>
+                <span>Let's Be Real.</span>
             </div>
         </div>
     </footer>
 
+    <script src="js/main.js"></script>
 </body>
 </html>
